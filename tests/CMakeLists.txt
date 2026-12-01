@@ -1,0 +1,3 @@
+add_executable(ecu_network_tests ecu_network_tests.cpp)
+target_link_libraries(ecu_network_tests PRIVATE ecu_network)
+add_test(NAME ecu_network_tests COMMAND ecu_network_tests)
